@@ -11,6 +11,7 @@ ventus-env commit id: 7e9790708d58ebf697d74fa8dadbaafa1232ca1d
 ```bash
 cd ventus-env/
 source env.sh
+git clone this repo to the dir poc/
 cd poc
 make
 VENTUS_BACKEND=rtlsim  make run
